@@ -1,0 +1,64 @@
+/* Colors live in variables, so changing the look means editing a few lines */
+:root {
+    --bg: #ffffff;
+    --text: #1f2328;
+    --muted: #59636e;
+    --link: #0b57d0;
+    --border: #d8dee4;
+  }
+  
+  /* Automatically switch to a dark palette if the visitor's device uses dark mode */
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0f1419;
+      --text: #e6e8eb;
+      --muted: #9aa4af;
+      --link: #7aa7ff;
+      --border: #2b323a;
+    }
+  }
+  
+  body {
+    margin: 0 auto;
+    max-width: 42rem;          /* keeps lines a comfortable reading width */
+    padding: 0 1.25rem;
+    background: var(--bg);
+    color: var(--text);
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    line-height: 1.65;
+  }
+  
+  a { color: var(--link); }
+  
+  header {
+    display: flex;
+    flex-wrap: wrap;           /* lets the nav drop below the name on narrow screens */
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 0.75rem 1.5rem;
+    padding: 1.5rem 0;
+    border-bottom: 1px solid var(--border);
+  }
+  
+  .site-name {
+    font-weight: 700;
+    font-size: 1.15rem;
+    color: var(--text);
+    text-decoration: none;
+  }
+  
+  nav a {
+    margin-right: 1rem;
+    color: var(--muted);
+    text-decoration: none;
+  }
+  nav a:hover { color: var(--link); }
+  
+  main { padding: 1.5rem 0 2.5rem; }
+  
+  footer {
+    padding: 1.25rem 0 2rem;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 0.9rem;
+  }
