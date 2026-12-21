@@ -62,3 +62,47 @@
     color: var(--muted);
     font-size: 0.9rem;
   }
+
+  /* Images never overflow the page */
+img { max-width: 100%; height: auto; }
+
+h1, h2, h3 { line-height: 1.25; }
+
+/* Small grey text, used for dates and details */
+.meta { color: var(--muted); font-size: 0.9rem; }
+
+/* Project cards: as many 16rem+ columns as fit, then wrap */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr));
+  gap: 1.25rem;
+  margin-top: 1.5rem;
+}
+.card {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 1.1rem 1.25rem;
+}
+.card:hover { border-color: var(--link); }
+.card h3 { margin-top: 0; margin-bottom: 0.4rem; }
+.card p { margin: 0.4rem 0; }
+
+/* Lists without bullets, used for publications and essays */
+.plain-list { list-style: none; padding: 0; }
+.plain-list li { margin-bottom: 1.25rem; }
+
+/* Code, quotes and wide math inside essays */
+pre {
+  overflow-x: auto;
+  padding: 0.9rem 1rem;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+}
+code { font-size: 0.95em; }
+blockquote {
+  margin: 1.25rem 0;
+  padding-left: 1rem;
+  border-left: 3px solid var(--border);
+  color: var(--muted);
+}
+.katex-display { overflow-x: auto; overflow-y: hidden; }
